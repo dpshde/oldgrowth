@@ -104,6 +104,17 @@ This file translates `../STATE_MACHINE.md` into current tools and domains. It's 
   - "I should probably…": guilt, not choice. Would you choose it again?
 - **Grade commitments and logistics, not people.** For relationship, health, or legal decisions, suggest the right human expert where the stakes warrant one.
 
+## Workflows and tooling (DevOps, scripts, and agent setups)
+- **Core:** Clean trunks, verified outputs, and one source of truth per rule or build. Global helpers and wrappers are consumables.
+- **Read the five trails before building anything** (use records the system already keeps; never invent from a wishlist):
+  1. **Failure and rework:** non-zero exits in shell/task history, red CI runs, `fix:`/`revert` churn hotspots, and agent transcript retries or user corrections.
+  2. **Repetition and wait:** slow inner loops, manual multi-step recipes, high context-switch rates, and facts re-explained across sessions.
+  3. **Drift and entropy:** dirty or behind checkouts, orphaned worktrees, disabled hooks, duplicated configs across repos/harnesses, and regenerable cache growth.
+  4. **Zero-reach:** tasks, scripts, docs, branches, or deps with zero recent use (keeps audits net-subtractive).
+  5. **Silent risk and burn:** active paid cloud/GPU sessions, swallowed errors (`2>/dev/null || true`) on safety guards, un-versioned local config, and missing backups.
+- **Rules:** Keep anything CI needs inside the repo (never globalize it). Add a helper only after the second repeat; make repairs idempotent and fail loudly on ambiguous state. Delete any global helper unused after 30 days.
+- **Common BLOAT:** background watcher daemons, global aliases shadowing repo tasks, a separate skill duplicating live `--help`/`mise tasks`, and wrappers that hide failures.
+
 ## Documents, prompts, and skills (including this one)
 - **Core:** the decisions the text enables. The words are consumable.
 - **Measures:** words, token cost, duplicated rules, rules no eval exercises, stale references.
