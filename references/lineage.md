@@ -30,6 +30,7 @@ Where each part of the machine comes from. Open this when trimming, investing, o
 **Deeper toolkit:** the 40 inventive principles (e.g. segmentation, taking out, local quality, merging, universality, nesting, prior action, self-service, cheap short-lived objects), the contradiction matrix, and S-curve analysis of a system's maturity.
 
 ## Other sources
+- **Proverbs 30:8–9:** "neither poverty nor riches" — the two-sided floor: enough, without excess or want.
 - **The Lindy effect:** what has lasted tends to keep lasting.
 - **"Choose boring technology"** (Dan McKinley): spend novelty only where it matters.
 - **One-way vs. two-way doors:** separates decisions by how reversible they are.
